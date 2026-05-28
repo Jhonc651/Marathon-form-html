@@ -1,12 +1,16 @@
-# Marathon Form Project
+# Marathon Registration Form
 
-This is my first HTML practice project.
+A simple HTML form project built while learning web development.
 
-## What I learned:
+---
+
+## What I learned
 - HTML forms
 - input types
 - labels
-- basic structure
+- form structure
 
-## Purpose:
-Practice project while learning web development.
+---
+
+## Tech Used
+- HTML
