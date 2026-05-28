@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Race Registrations!</title>
+</head>
+<body>
+<h1>Marathon Registration Form</h1>
+<form action="/Jhon">
+    <label for="First-Name">Name:</label>
+    <input type="text" id="First-Name" name="First Name" required>
+    <label for="Last-Name">Last Name:</label>
+    <input type="text" id="Last-Name" name="Last Name" required>
+   
+        <h2>Select a Race:</h2>
+         <p>
+        <label for="Fun-Run 5k">Fun Run 5k</label>
+        <input type="radio" id="Fun-Run 5k" name="Race" value="Fun Run 5k">
+        <p>
+         <label for="Half-Marathon">Half Marathon</label>
+        <input type="radio" id="Half-Marathon" name="Race" value="Half Marathon">
+        </p>
+        <p>
+         <label for="Full-Marathon">Full Marathon</label>
+        <input type="radio" id="Full-Marathon" name="Race" value="Full Marathon">
+        </p>
+    </p>
+    <p>
+        <label for="email" >Enter your email:</label>
+        <input type="email" id="email" name="email" required>   
+        <label for="password" >Enter your password:</label>
+        <input type="password" id="password" name="password" required>
+    </p>
+    <label for="age">Select your age:</label>
+    <select id="age" name="age" required>
+        <option value="">-- Select --</option>
+        <option value="18-30">18-30</option>
+        <option value="31-50">31-50</option>
+        <option value="51+">51+</option>
+    </select>
+    <button type="submit" >Register  </button>
+</form>
+
+    
+</body>
+</html>
